@@ -1,12 +1,1 @@
-{
-  "project": {
-    "name": "Sample PLDC Solution",
-    "code": "SAMPLE"
-  },
-  "repos": {
-    "frontend": "https://github.com/LordIllidan/PdlcTemplateAngularFrontend",
-    "backend_dotnet": "https://github.com/LordIllidan/PdlcTemplateDotNetApi",
-    "gitops": "https://github.com/LordIllidan/PdlcTemplateFluxGitOps",
-    "liquibase_db": "https://github.com/LordIllidan/PdlcTemplateLiquibaseDb"
-  }
-}
+{"project":{"name":"System do zarządzania szablonami maili","code":"MAILTEMPLATESSYSTEM"},"repos":{"frontend":"https://github.com/LordIllidan/mail-templates-system-fe","backend_dotnet":"https://github.com/LordIllidan/mail-templates-system-api","gitops":"https://github.com/LordIllidan/mail-templates-system-gitops","liquibase_db":"https://github.com/LordIllidan/mail-templates-system-db"}}
